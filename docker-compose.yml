@@ -14,7 +14,7 @@ x-seguro: &seguro
 
 services:
   db:
-    image: pgvector/pgvector:0.8.7-pg17
+    image: pgvector/pgvector:1.0.0-pg17
     # Sem cap_drop: o entrypoint do Postgres comeca como root para ajustar o
     # dono da pasta de dados e depois troca para o usuario "postgres".
     security_opt:
